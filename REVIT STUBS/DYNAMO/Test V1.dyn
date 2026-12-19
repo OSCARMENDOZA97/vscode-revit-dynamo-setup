@@ -1,0 +1,232 @@
+{
+  "Uuid": "20f58cf8-b816-4158-aea0-9080d40bcb99",
+  "IsCustomNode": false,
+  "Description": "",
+  "Name": "Test V1",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "PythonNodeModels.PythonStringNode, PythonNodeModels",
+      "Engine": "PythonNet3",
+      "VariableInputPorts": true,
+      "Id": "45b89fe05ffe4d84b08f3bf6f950e778",
+      "NodeType": "ExtensionNode",
+      "Inputs": [
+        {
+          "Id": "bd00cf96c72c41b68ab6e91068a41568",
+          "Name": "script",
+          "Description": "Python script to run.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "b1841c47663d44439c75c40a5e463ee4",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs a Python script from a string."
+    },
+    {
+      "ConcreteType": "PythonNodeModels.PythonNode, PythonNodeModels",
+      "Code": "# Abre y lee el archivo manualmente\r\nfile_path = open(r\"C:\\Users\\oscar(EJEMPLO UBICACION)\",\"r\")\r\n\r\ninterpreter = file_path.read()\r\n# Output del contenido\r\nOUT = interpreter",
+      "Engine": "PythonNet3",
+      "VariableInputPorts": true,
+      "Id": "db6d7564b10440cf9c2f99d8558db8b4",
+      "NodeType": "PythonScriptNode",
+      "Inputs": [
+        {
+          "Id": "41b8a808b4224b779738fc3fe7eaa665",
+          "Name": "IN[0]",
+          "Description": "Input #0",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "77900920f85c4fa48b2dc6ba697c3613",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs an embedded Python script."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.BoolSelector, CoreNodeModels",
+      "Id": "23b81f63f5b741d4ac7d6f417a483787",
+      "NodeType": "BooleanInputNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "e83f2528a3644125abd01008fc2f74b8",
+          "Name": "",
+          "Description": "Boolean",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Enables selection between True and False",
+      "InputValue": true
+    }
+  ],
+  "Connectors": [
+    {
+      "Start": "77900920f85c4fa48b2dc6ba697c3613",
+      "End": "bd00cf96c72c41b68ab6e91068a41568",
+      "Id": "62f0c817cb064334a48fdcbbe62e1c7b",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "e83f2528a3644125abd01008fc2f74b8",
+      "End": "41b8a808b4224b779738fc3fe7eaa665",
+      "Id": "739a2604bf2d43c6b28e8a890af6681d",
+      "IsHidden": "False"
+    }
+  ],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [
+    {
+      "Name": "PythonNet3 Engine",
+      "Version": "1.4.8.0",
+      "ReferenceType": "Package",
+      "Nodes": [
+        "45b89fe05ffe4d84b08f3bf6f950e778"
+      ]
+    }
+  ],
+  "EnableLegacyPolyCurveBehavior": true,
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "ExtensionWorkspaceData": [
+    {
+      "ExtensionGuid": "28992e1d-abb9-417f-8b1b-05e053bee670",
+      "Name": "Properties",
+      "Version": "2.19",
+      "Data": {}
+    },
+    {
+      "ExtensionGuid": "DFBD9CC0-DB40-457A-939E-8C8555555A9D",
+      "Name": "Generative Design",
+      "Version": "6.1",
+      "Data": {}
+    }
+  ],
+  "Author": "",
+  "Linting": {
+    "activeLinter": "None",
+    "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
+    "warningCount": 0,
+    "errorCount": 0
+  },
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": true,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "4.2.2.6377",
+      "RunType": "Manual",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "_Background Preview",
+      "EyeX": -17.0,
+      "EyeY": 24.0,
+      "EyeZ": 50.0,
+      "LookX": 12.0,
+      "LookY": -13.0,
+      "LookZ": -58.0,
+      "UpX": 0.0,
+      "UpY": 1.0,
+      "UpZ": 0.0
+    },
+    "ConnectorPins": [],
+    "NodeViews": [
+      {
+        "Id": "45b89fe05ffe4d84b08f3bf6f950e778",
+        "Name": "Python Script From String",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 649.6201972142225,
+        "Y": 324.23401542413166
+      },
+      {
+        "Id": "db6d7564b10440cf9c2f99d8558db8b4",
+        "Name": "MAIN",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 383.9729936328028,
+        "Y": 212.61352409920443
+      },
+      {
+        "Id": "23b81f63f5b741d4ac7d6f417a483787",
+        "Name": "Boolean",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 135.1230804436808,
+        "Y": 182.84675802641908
+      }
+    ],
+    "Annotations": [
+      {
+        "Id": "6cf5cc736b3741dc8ff43b7bc099e2c0",
+        "Title": "EDITAR LA UBICACION",
+        "DescriptionText": null,
+        "IsExpanded": true,
+        "WidthAdjustment": 0.0,
+        "HeightAdjustment": 0.0,
+        "UserSetWidth": 0.0,
+        "UserSetHeight": 0.0,
+        "Nodes": [],
+        "HasNestedGroups": false,
+        "Left": 391.02090673972805,
+        "Top": 173.9831472692926,
+        "Width": 0.0,
+        "Height": 0.0,
+        "FontSize": 36.0,
+        "GroupStyleId": "00000000-0000-0000-0000-000000000000",
+        "InitialTop": 0.0,
+        "InitialHeight": 0.0,
+        "TextblockHeight": 0.0,
+        "IsOptionalInPortsCollapsed": false,
+        "IsUnconnectedOutPortsCollapsed": false,
+        "HasToggledOptionalInPorts": false,
+        "HasToggledUnconnectedOutPorts": false,
+        "Background": "#FFC1D676"
+      }
+    ],
+    "X": 95.04943524659939,
+    "Y": -50.15481913985013,
+    "Zoom": 1.5394974577794531
+  }
+}
